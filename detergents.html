@@ -1,0 +1,1111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Detergent Powders & Soaps | SONIA GENERAL TRADING LLC</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #102b46;
+    --gold: #d6ad5b;
+    --light-gold: #e5bd69;
+    --cream: #f8f6f1;
+    --text: #333;
+    --muted: #777;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.header {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,.12);
+}
+
+.nav-container {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+}
+
+.logo img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.logo-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    line-height: 1.1;
+}
+
+.logo-text span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.logo-text small {
+    color: var(--light-gold);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.nav-container nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-container nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.nav-container nav a:hover {
+    color: var(--light-gold);
+}
+
+.nav-button {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 11px 18px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.category-hero {
+    min-height: 340px;
+    background:
+        linear-gradient(rgba(9,31,51,.78), rgba(9,31,51,.78)),
+        url('https://images.unsplash.com/photo-1585421514738-01798e348b17?w=1600&q=85')
+        center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    padding: 65px 0;
+}
+
+.eyebrow {
+    color: var(--light-gold);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.category-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.category-hero h1 span {
+    color: var(--light-gold);
+}
+
+.category-hero p {
+    max-width: 720px;
+    margin: auto;
+    color: #eee;
+    font-size: 15px;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+    padding: 17px 0;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.breadcrumb a {
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    padding: 40px 0 35px;
+}
+
+.section-label {
+    color: #ad8538;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.intro h2 span {
+    color: #bd9145;
+}
+
+.intro p {
+    max-width: 720px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* PRODUCTS */
+
+.products-section {
+    padding: 25px 0 65px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    border: 1px solid #eee;
+    border-radius: 9px;
+    overflow: hidden;
+    background: white;
+    transition: .3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,.04);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.10);
+}
+
+.product-image {
+    height: 190px;
+    overflow: hidden;
+    background: var(--cream);
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 19px;
+    text-align: center;
+}
+
+.product-info span {
+    color: #ad8538;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.product-info h3 {
+    color: var(--navy);
+    font-size: 16px;
+    margin: 8px 0;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-info p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 16px;
+    min-height: 38px;
+}
+
+.product-enquiry {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-size: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.product-enquiry:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+/* BACK BUTTON */
+
+.back-section {
+    text-align: center;
+    padding: 35px 0 60px;
+}
+
+.back-button {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.back-button:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0b2035;
+    color: white;
+    padding-top: 45px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.5fr;
+    gap: 35px;
+    padding-bottom: 35px;
+}
+
+.footer-logo {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.footer h3 {
+    color: var(--light-gold);
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.footer p,
+.footer a {
+    color: #d5dce4;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.footer-links a {
+    display: block;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: var(--light-gold);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,.12);
+    text-align: center;
+    padding: 17px;
+    font-size: 12px;
+    color: #c7cbd0;
+}
+
+/* WHATSAPP */
+
+.whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 999;
+    background: #25d366;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .nav-container nav {
+        gap: 13px;
+    }
+}
+
+@media(max-width: 800px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .nav-container nav {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .nav-container nav.active {
+        display: flex;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 13px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 520px) {
+    .container {
+        width: 92%;
+    }
+
+    .logo img {
+        width: 47px;
+        height: 47px;
+    }
+
+    .logo-text h2 {
+        font-size: 21px;
+    }
+
+    .logo-text span {
+        font-size: 9px;
+    }
+
+    .logo-text small {
+        font-size: 8px;
+    }
+
+    .category-hero {
+        min-height: 280px;
+    }
+
+    .category-hero p {
+        font-size: 13px;
+    }
+
+    .intro h2 {
+        font-size: 26px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .product-image {
+        height: 125px;
+    }
+
+    .product-info {
+        padding: 12px 8px;
+    }
+
+    .product-info h3 {
+        font-size: 13px;
+    }
+
+    .product-info p {
+        font-size: 10px;
+    }
+
+    .product-enquiry {
+        font-size: 10px;
+        padding: 8px 10px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpeg" alt="Sonia General Trading Logo">
+
+            <div class="logo-text">
+                <h2>SONIA</h2>
+                <span>GENERAL TRADING LLC</span>
+                <small>WHOLESALE &amp; RETAIL TRADING</small>
+            </div>
+        </a>
+
+        <nav id="navMenu">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#products">Products</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <a href="index.html#contact" class="nav-button">Get In Touch</a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </div>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="category-hero">
+
+    <div class="container hero-content">
+
+        <p class="eyebrow">SONIA GENERAL TRADING LLC</p>
+
+        <h1>
+            Detergent Powders<br>
+            <span>&amp; Soaps</span>
+        </h1>
+
+        <p>
+            Explore our range of detergent powders,
+            dishwashing products, cleaning liquids
+            and household soaps from various brands.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- BREADCRUMB -->
+
+<div class="container breadcrumb">
+    <a href="index.html">Home</a> /
+    <a href="index.html#products">Product Categories</a> /
+    Detergent Powders &amp; Soaps
+</div>
+
+
+<!-- INTRO -->
+
+<section class="intro">
+
+    <div class="container">
+
+        <p class="section-label">OUR PRODUCT COLLECTION</p>
+
+        <h2>Explore Our <span>Cleaning Products</span></h2>
+
+        <p>
+            Browse our detergent powders, washing products,
+            dishwashing liquids and soaps. Contact us for
+            availability, pricing and wholesale or retail enquiries.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- PRODUCT SECTION -->
+
+<section class="products-section">
+
+    <div class="container">
+
+        <div class="product-grid">
+
+
+            <!-- 1. TIDE -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Tide detergent"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>DETERGENT</span>
+                    <h3>TIDE</h3>
+                    <p>Detergent product for everyday laundry cleaning.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20TIDE."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 2. ARIEL -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Ariel detergent"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>DETERGENT</span>
+                    <h3>ARIEL</h3>
+                    <p>Laundry detergent for everyday washing needs.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20ARIEL."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 3. TAWASH -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Tawash cleaning product"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>CLEANING PRODUCTS</span>
+                    <h3>TAWASH</h3>
+                    <p>Household cleaning product.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20TAWASH."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 4. CLOROX -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Clorox cleaning product"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>CLEANING PRODUCTS</span>
+                    <h3>CLOROX</h3>
+                    <p>Household cleaning product.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20CLOROX."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 5. TAJ -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Taj cleaning product"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>CLEANING PRODUCTS</span>
+                    <h3>TAJ</h3>
+                    <p>Household cleaning product.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20TAJ."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 6. UJALA -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Ujala cleaning product"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>LAUNDRY CARE</span>
+                    <h3>UJALA</h3>
+                    <p>Laundry care product.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20UJALA."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 7. COMFORT DILUTE -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Comfort Dilute"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>FABRIC CARE</span>
+                    <h3>COMFORT DILUTE</h3>
+                    <p>Fabric care product for laundry use.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20COMFORT%20DILUTE."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 8. NO.1 ACTION -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="No.1 Action detergent"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>DETERGENT</span>
+                    <h3>NO.1 ACTION</h3>
+                    <p>Laundry cleaning product.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20NO.1%20ACTION."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 9. FAIRY DISHWASH LIQUID -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Fairy dishwashing liquid"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>DISHWASHING LIQUID</span>
+                    <h3>FAIRY DISHWASH LIQUID</h3>
+                    <p>Liquid dishwashing product for kitchen cleaning.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20FAIRY%20DISHWASH%20LIQUID."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 10. BLOOM HAND WASH -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Bloom hand wash"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>HAND WASH</span>
+                    <h3>BLOOM HAND WASH</h3>
+                    <p>Hand wash for everyday hand hygiene.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20BLOOM%20HAND%20WASH."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 11. LUX HAND WASH -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Lux hand wash"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>HAND WASH</span>
+                    <h3>LUX HAND WASH</h3>
+                    <p>Hand wash for everyday personal care.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20LUX%20HAND%20WASH."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 12. WHITE DETERGENT POWDER -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="White detergent powder"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>DETERGENT POWDER</span>
+                    <h3>WHITE DETERGENT POWDER</h3>
+                    <p>Detergent powder for laundry cleaning.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20WHITE%20DETERGENT%20POWDER."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 13. WIZ DETERGENT POWDER -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Wiz detergent powder"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>DETERGENT POWDER</span>
+                    <h3>WIZ DETERGENT POWDER</h3>
+                    <p>Detergent powder for everyday washing needs.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20WIZ%20DETERGENT%20POWDER."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 14. UJALA SOAP -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800&q=85"
+                         alt="Ujala soap"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>SOAP</span>
+                    <h3>UJALA SOAP</h3>
+                    <p>Soap product for household cleaning needs.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20UJALA%20SOAP."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 15. DR. WASH SOAP -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800&q=85"
+                         alt="Dr. Wash soap"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>SOAP</span>
+                    <h3>DR. WASH SOAP</h3>
+                    <p>Soap product for everyday household use.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20DR.%20WASH%20SOAP."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 16. EXO DISH WASH -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+                         alt="Exo dish wash"
+                         loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span>DISHWASHING</span>
+                    <h3>EXO DISH WASH</h3>
+                    <p>Dishwashing product for everyday kitchen cleaning.</p>
+
+                    <a class="product-enquiry"
+                       href="https://wa.me/971XXXXXXXXX?text=Hello%20SONIA%20GENERAL%20TRADING%20LLC%2C%20I%20would%20like%20to%20enquire%20about%20EXO%20DISH%20WASH."
+                       target="_blank" rel="noopener noreferrer">
+                        Enquire on WhatsApp →
+                    </a>
+                </div>
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BACK TO CATEGORIES -->
+
+<section class="back-section">
+
+    <div class="container">
+
+        <a href="index.html#products" class="back-button">
+            ← Back to All Categories
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div>
+
+            <img src="images/logo.jpeg"
+                 alt="SONIA GENERAL TRADING LLC"
+                 class="footer-logo">
+
+            <p>
+                SONIA GENERAL TRADING LLC offers wholesale
+                and retail trading of a wide range of products
+                with reliable delivery support.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#products">Product Categories</a>
+            <a href="index.html#contact">Contact</a>
+
+        </div>
+
+        <div>
+
+            <h3>Our Products</h3>
+
+            <p>Detergent Powders</p>
+            <p>Dishwashing Products</p>
+            <p>Hand Wash</p>
+            <p>Household Soaps</p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 SONIA GENERAL TRADING LLC. All Rights Reserved.
+    </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+
+<a href="https://wa.me/971XXXXXXXXX"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer">
+    WhatsApp Enquiry
+</a>
+
+
+<!-- MOBILE MENU JAVASCRIPT -->
+
+<script>
+
+const menuToggle = document.getElementById("menuToggle");
+
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", function() {
+
+    navMenu.classList.toggle("active");
+
+    const isOpen = navMenu.classList.contains("active");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.innerHTML = isOpen ? "✕" : "☰";
+
+});
+
+navMenu.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navMenu.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.innerHTML = "☰";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

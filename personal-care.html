@@ -1,0 +1,1247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Personal Care, Household & Stationery | SONIA GENERAL TRADING LLC</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #102b46;
+    --gold: #d6ad5b;
+    --light-gold: #e5bd69;
+    --cream: #f8f6f1;
+    --text: #333;
+    --muted: #777;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.header {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,.12);
+}
+
+.nav-container {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+}
+
+.logo img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.logo-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    line-height: 1.1;
+}
+
+.logo-text span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.logo-text small {
+    color: var(--light-gold);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.nav-container nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-container nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.nav-container nav a:hover {
+    color: var(--light-gold);
+}
+
+.nav-button {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 11px 18px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.category-hero {
+    min-height: 340px;
+    background:
+        linear-gradient(rgba(9,31,51,.78), rgba(9,31,51,.78)),
+        url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=1600&q=85')
+        center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    padding: 65px 0;
+}
+
+.eyebrow {
+    color: var(--light-gold);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.category-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.category-hero h1 span {
+    color: var(--light-gold);
+}
+
+.category-hero p {
+    max-width: 720px;
+    margin: auto;
+    color: #eee;
+    font-size: 15px;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+    padding: 17px 0;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.breadcrumb a {
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    padding: 35px 0 25px;
+}
+
+.section-label {
+    color: #ad8538;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.intro h2 span {
+    color: #bd9145;
+}
+
+.intro p {
+    max-width: 720px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* SUBCATEGORY NAVIGATION */
+
+.subcategory-navigation {
+    background: var(--cream);
+    padding: 25px 0;
+    margin: 20px 0 35px;
+}
+
+.subcategory-navigation h3 {
+    text-align: center;
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 17px;
+}
+
+.category-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.category-links a {
+    background: white;
+    color: var(--navy);
+    text-decoration: none;
+    border: 1px solid #e5dfd2;
+    border-radius: 30px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.category-links a:hover {
+    background: var(--navy);
+    color: white;
+    border-color: var(--navy);
+}
+
+/* SUBCATEGORY SECTIONS */
+
+.subcategory-section {
+    padding: 35px 0;
+    border-bottom: 1px solid #eee;
+    scroll-margin-top: 115px;
+}
+
+.subcategory-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.heading-number {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    display: grid;
+    place-items: center;
+    background: var(--navy);
+    color: var(--light-gold);
+    font-weight: 700;
+    border-radius: 50%;
+}
+
+.subcategory-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 25px;
+}
+
+.subcategory-heading p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* PRODUCT GRID */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #eee;
+    border-radius: 9px;
+    overflow: hidden;
+    background: white;
+    transition: .3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,.04);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.10);
+}
+
+.product-image {
+    height: 155px;
+    overflow: hidden;
+    background: #f2f0eb;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 16px;
+    text-align: center;
+}
+
+.product-info h3 {
+    color: var(--navy);
+    font-size: 15px;
+    margin-bottom: 10px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-info p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 13px;
+}
+
+.product-enquiry {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    padding: 9px 13px;
+    border-radius: 4px;
+    font-size: 11px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.product-enquiry:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+/* BACK BUTTON */
+
+.back-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.back-button {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.back-button:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0b2035;
+    color: white;
+    padding-top: 45px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.5fr;
+    gap: 35px;
+    padding-bottom: 35px;
+}
+
+.footer-logo {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.footer h3 {
+    color: var(--light-gold);
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.footer p,
+.footer a {
+    color: #d5dce4;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.footer-links a {
+    display: block;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: var(--light-gold);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,.12);
+    text-align: center;
+    padding: 17px;
+    font-size: 12px;
+    color: #c7cbd0;
+}
+
+/* WHATSAPP */
+
+.whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 999;
+    background: #25d366;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .nav-container nav {
+        gap: 13px;
+    }
+}
+
+@media(max-width: 800px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .nav-container nav {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .nav-container nav.active {
+        display: flex;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 13px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 520px) {
+    .container {
+        width: 92%;
+    }
+
+    .logo img {
+        width: 47px;
+        height: 47px;
+    }
+
+    .logo-text h2 {
+        font-size: 21px;
+    }
+
+    .logo-text span {
+        font-size: 9px;
+    }
+
+    .logo-text small {
+        font-size: 8px;
+    }
+
+    .category-hero {
+        min-height: 280px;
+    }
+
+    .category-hero p {
+        font-size: 13px;
+    }
+
+    .intro h2 {
+        font-size: 26px;
+    }
+
+    .subcategory-heading h2 {
+        font-size: 20px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .product-image {
+        height: 115px;
+    }
+
+    .product-info {
+        padding: 11px 7px;
+    }
+
+    .product-info h3 {
+        font-size: 12px;
+        min-height: 38px;
+    }
+
+    .product-info p {
+        font-size: 10px;
+    }
+
+    .product-enquiry {
+        font-size: 10px;
+        padding: 8px 9px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpeg" alt="Sonia General Trading Logo">
+
+            <div class="logo-text">
+                <h2>SONIA</h2>
+                <span>GENERAL TRADING LLC</span>
+                <small>WHOLESALE &amp; RETAIL TRADING</small>
+            </div>
+        </a>
+
+        <nav id="navMenu">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#products">Categories</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <a href="index.html#contact" class="nav-button">Get In Touch</a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+
+<section class="category-hero">
+    <div class="container hero-content">
+
+        <p class="eyebrow">SONIA GENERAL TRADING LLC</p>
+
+        <h1>
+            Personal Care, Household<br>
+            <span>&amp; Stationery Products</span>
+        </h1>
+
+        <p>
+            Explore our wide range of personal care, beauty,
+            fragrance, household and stationery products.
+            Quality products for everyday needs.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- BREADCRUMB -->
+
+<div class="container breadcrumb">
+    <a href="index.html">Home</a> /
+    <a href="index.html#products">Product Categories</a> /
+    Personal Care, Household &amp; Stationery
+</div>
+
+
+<!-- INTRO -->
+
+<section class="intro">
+    <div class="container">
+
+        <p class="section-label">OUR PRODUCT COLLECTION</p>
+
+        <h2>Explore Our <span>Products</span></h2>
+
+        <p>
+            Browse our products by subcategory. Select any brand
+            to enquire about product availability and wholesale
+            or retail supply through WhatsApp.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- SUBCATEGORY NAVIGATION -->
+
+<section class="subcategory-navigation">
+    <div class="container">
+
+        <h3>Browse Subcategories</h3>
+
+        <div class="category-links" id="categoryLinks"></div>
+
+    </div>
+</section>
+
+
+<!-- PRODUCTS WILL BE GENERATED HERE -->
+
+<main class="container" id="productSections"></main>
+
+
+<!-- BACK BUTTON -->
+
+<section class="back-section">
+    <div class="container">
+        <a href="index.html#products" class="back-button">
+            ← Back to All Categories
+        </a>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div>
+            <img src="images/logo.jpeg"
+                 alt="Sonia General Trading LLC"
+                 class="footer-logo">
+
+            <p>
+                SONIA GENERAL TRADING LLC offers wholesale
+                and retail trading of a wide range of products
+                with reliable delivery support.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#products">Product Categories</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+
+        <div>
+            <h3>Our Products</h3>
+            <p>Perfumes &amp; Personal Care</p>
+            <p>Hair &amp; Skin Care</p>
+            <p>Household Essentials</p>
+            <p>Stationery &amp; Daily Needs</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 SONIA GENERAL TRADING LLC. All Rights Reserved.
+    </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+
+<a href="https://wa.me/971XXXXXXXXX"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer">
+    WhatsApp Enquiry
+</a>
+
+
+<script>
+
+/* =========================================
+   PRODUCT SUBCATEGORIES AND BRANDS
+========================================= */
+
+/*
+   The images below are representative category photos.
+   Replace them with actual product photos when available.
+*/
+
+const categories = [
+
+{
+    name: "Air Fresheners",
+    image: "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=700&q=85",
+    products: [
+        "RE CARE",
+        "CONCORD",
+        "ARDAL ZAFARAN",
+        "66 DAYS CAR CENTS"
+    ]
+},
+
+{
+    name: "Perfumes",
+    image: "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85",
+    products: [
+        "AL REHAB",
+        "MARYAM",
+        "DIRHAM",
+        "MOUSUF",
+        "BLUE FOR MEN",
+        "BLUE FOR WOMEN",
+        "ETERNAL"
+    ]
+},
+
+{
+    name: "Attar",
+    image: "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=700&q=85",
+    products: [
+        "AL REHAB"
+    ]
+},
+
+{
+    name: "Body Lotion",
+    image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85",
+    products: [
+        "MARYAM",
+        "RAJA"
+    ]
+},
+
+{
+    name: "Perfumed Talc",
+    image: "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=700&q=85",
+    products: [
+        "FLOWER",
+        "ENCHANTEUR"
+    ]
+},
+
+{
+    name: "Deodorants & Roll-ons",
+    image: "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=85",
+    products: [
+        "NYCIL DEODORANT",
+        "FOGG",
+        "GATSBY",
+        "NIVEA ROLL ON",
+        "FA ROLL ON",
+        "LATTAFA DEODORANT",
+        "AXE DEODORANT"
+    ]
+},
+
+{
+    name: "Creams & Gels",
+    image: "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85",
+    products: [
+        "GLOW LOVELY",
+        "GLOW HANDSOME",
+        "SMART AND HANDSOME",
+        "SUN BLOCK STAR SUN CREAM",
+        "SUN BLOCK LAFRESH SUN CREAM",
+        "SUN BLOCK ZIORA SUN CREAM",
+        "TIBET SNOW CREAM",
+        "GATSBY GEL",
+        "NIVEA CREAM",
+        "DOVE CREAM",
+        "VASELINE CREAM"
+    ]
+},
+
+{
+    name: "Hair Cream",
+    image: "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=700&q=85",
+    products: [
+        "BRYLCREAM",
+        "PARACHUTE",
+        "VATIKA"
+    ]
+},
+
+{
+    name: "Face Wash",
+    image: "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=700&q=85",
+    products: [
+        "JUNSUI",
+        "HIMALAYA"
+    ]
+},
+
+{
+    name: "Hair Oils",
+    image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85",
+    products: [
+        "KUMARIKA HAIR OIL",
+        "HIMAMI NAVARATNA",
+        "KEO KARPIN HAIR OIL",
+        "VATIKA NATURALS HAIR OIL",
+        "ALMOND DROPS HAIR OIL",
+        "PARACHUTE SAMPOORNA HAIR OIL",
+        "PARACHUTE COCONUT OIL",
+        "PARACHUTE JASMINE FLORA HAIR OIL",
+        "VASELINE HAIR TONIC OIL"
+    ]
+},
+
+{
+    name: "Lip Balm",
+    image: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=700&q=85",
+    products: [
+        "LABELLO",
+        "SENORITA"
+    ]
+},
+
+{
+    name: "Natural Hair Colour",
+    image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=85",
+    products: [
+        "KOLESTONE",
+        "ROYAL BLACK HENNA",
+        "SISO HAIR COLOUR",
+        "HENNA SPEEDY HAIR COLOUR",
+        "MALANO HAIR COLOUR",
+        "APPLE HAIR COLOUR CREAM"
+    ]
+},
+
+{
+    name: "Medical & Pain Relief Items",
+    image: "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=700&q=85",
+    products: [
+        "AXE BRAND MEDICINE OIL",
+        "OMEGA PAIN KILLER",
+        "MOOV PAIN RELIEF",
+        "DEEP HEET PAIN RELIEF",
+        "TIGER BALM",
+        "ZANDU BALM",
+        "SAANTAVIK BAND AID",
+        "RADIAN PAIN RELIEF"
+    ]
+},
+
+{
+    name: "Heel Repair",
+    image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=700&q=85",
+    products: [
+        "SIGLO HEEL REPAIR"
+    ]
+},
+
+{
+    name: "Suruma",
+    image: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=700&q=85",
+    products: [
+        "LATIF SAEED SURUMA",
+        "KHOJATI SURUMA"
+    ]
+},
+
+{
+    name: "Hair Remover Cream",
+    image: "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85",
+    products: [
+        "VEET HAIR REMOVER CREAM"
+    ]
+},
+
+{
+    name: "Sewing Thread",
+    image: "https://images.unsplash.com/photo-1584992236310-6edddc08acff?w=700&q=85",
+    products: [
+        "INTERBIRDS"
+    ]
+},
+
+{
+    name: "Insect Spray",
+    image: "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=700&q=85",
+    products: [
+        "PIFPAF INSECT SPRAY"
+    ]
+},
+
+{
+    name: "Incense Sticks",
+    image: "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700&q=85",
+    products: [
+        "CYCLE",
+        "VIJI",
+        "CONCORD"
+    ]
+},
+
+{
+    name: "Scissors",
+    image: "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85",
+    products: [
+        "THREE STAR SCISSORS",
+        "ZAJEL MANICURE SCISSORS"
+    ]
+},
+
+{
+    name: "Cotton Buds",
+    image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85",
+    products: [
+        "SEA PEARL"
+    ]
+},
+
+{
+    name: "Super Glue",
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=700&q=85",
+    products: [
+        "SUPER GLUE"
+    ]
+},
+
+{
+    name: "Lighters & Butane Gas",
+    image: "https://images.unsplash.com/photo-1586864387789-628af9feed72?w=700&q=85",
+    products: [
+        "NKT LIGHTER",
+        "BAIDA LIGHTER",
+        "FINIX LIGHTER",
+        "BUTAN GAS"
+    ]
+},
+
+{
+    name: "WD-40",
+    image: "https://images.unsplash.com/photo-1586864387789-628af9feed72?w=700&q=85",
+    products: [
+        "WD-40"
+    ]
+},
+
+{
+    name: "After Shave",
+    image: "https://images.unsplash.com/photo-1621607512214-68297480165e?w=700&q=85",
+    products: [
+        "DENIM AFTER SHAVE",
+        "CONCORD AFTER SHAVE"
+    ]
+},
+
+{
+    name: "Shaving Products",
+    image: "https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=700&q=85",
+    products: [
+        "GILLETTE SHAVING FOAM"
+    ]
+},
+
+{
+    name: "Hand Wash",
+    image: "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=700&q=85",
+    products: [
+        "LAFRESH HAND WASH",
+        "ABAAN HAND WASH"
+    ]
+},
+
+{
+    name: "Batteries",
+    image: "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=700&q=85",
+    products: [
+        "PANASONIC BATTERIES",
+        "ENERGIZER ALKALINE BATTERIES",
+        "EVERYDAY BATTERIES"
+    ]
+},
+
+{
+    name: "Pens & Markers",
+    image: "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85",
+    products: [
+        "GIGIS PEN",
+        "VIGO PEN",
+        "CELLO PEN",
+        "NATARAJ PEN",
+        "DOLLAR PERMANENT MARKER",
+        "SMOOTHLINE PERMANENT MARKER",
+        "FLEMINGO CORRECTION PEN"
+    ]
+},
+
+{
+    name: "Razors",
+    image: "https://images.unsplash.com/photo-1621607512214-68297480165e?w=700&q=85",
+    products: [
+        "TREET TIDY BODY RAZOR",
+        "LORD RAZOR",
+        "WETELL BODY RAZOR",
+        "GILLETTE RAZOR",
+        "CONCORD RAZOR"
+    ]
+},
+
+{
+    name: "Tissues",
+    image: "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=700&q=85",
+    products: [
+        "ROSE POCKET TISSUE",
+        "FINE POCKET TISSUE",
+        "MASSAFI TISSUE",
+        "ALOKOZAY TISSUE",
+        "ALFAJR TISSUE",
+        "AL AIN TISSUE",
+        "PRAN TISSUE",
+        "HI CARE TISSUE"
+    ]
+}
+
+];
+
+
+/* =========================================
+   CREATE SUBCATEGORY NAVIGATION
+========================================= */
+
+const categoryLinks = document.getElementById("categoryLinks");
+
+const productSections = document.getElementById("productSections");
+
+categories.forEach((category, index) => {
+
+    const sectionId = "subcategory-" + (index + 1);
+
+    const link = document.createElement("a");
+
+    link.href = "#" + sectionId;
+
+    link.textContent = category.name;
+
+    categoryLinks.appendChild(link);
+
+
+    /* =====================================
+       CREATE SUBCATEGORY SECTION
+    ===================================== */
+
+    const section = document.createElement("section");
+
+    section.className = "subcategory-section";
+
+    section.id = sectionId;
+
+
+    const heading = document.createElement("div");
+
+    heading.className = "subcategory-heading";
+
+    heading.innerHTML = `
+        <div class="heading-number">${String(index + 1).padStart(2, "0")}</div>
+        <div>
+            <h2>${category.name}</h2>
+            <p>${category.products.length} products / brands</p>
+        </div>
+    `;
+
+
+    const grid = document.createElement("div");
+
+    grid.className = "product-grid";
+
+
+    /* =====================================
+       CREATE INDIVIDUAL PRODUCT CARDS
+    ===================================== */
+
+    category.products.forEach(product => {
+
+        const card = document.createElement("article");
+
+        card.className = "product-card";
+
+        const message = encodeURIComponent(
+            "Hello SONIA GENERAL TRADING LLC, I would like to enquire about " +
+            product + " under " + category.name + ". Please share availability and price."
+        );
+
+        card.innerHTML = `
+            <div class="product-image">
+                <img
+                    src="${category.image}"
+                    alt="${product}"
+                    loading="lazy">
+            </div>
+
+            <div class="product-info">
+                <h3>${product}</h3>
+
+                <p>
+                    ${category.name} product available
+                    for wholesale and retail enquiry.
+                </p>
+
+                <a
+                    class="product-enquiry"
+                    href="https://wa.me/971XXXXXXXXX?text=${message}"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Enquire on WhatsApp →
+                </a>
+            </div>
+        `;
+
+        grid.appendChild(card);
+
+    });
+
+
+    section.appendChild(heading);
+
+    section.appendChild(grid);
+
+    productSections.appendChild(section);
+
+});
+
+
+/* =========================================
+   MOBILE NAVIGATION
+========================================= */
+
+const menuToggle = document.getElementById("menuToggle");
+
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", function() {
+
+    navMenu.classList.toggle("active");
+
+    const isOpen = navMenu.classList.contains("active");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.innerHTML = isOpen ? "✕" : "☰";
+
+});
+
+
+navMenu.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navMenu.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.innerHTML = "☰";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

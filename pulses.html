@@ -1,0 +1,568 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulses & Canned Food | Sonia General Trading LLC</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --navy: #102b46;
+      --gold: #d6ad5b;
+      --light-gold: #e5bd69;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: #26384a;
+      background: #f7f8fa;
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 14px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 12px rgba(0,0,0,.15);
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-area img {
+      width: 55px;
+      height: 55px;
+      object-fit: contain;
+      border-radius: 6px;
+      background: white;
+    }
+
+    .logo-area h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: var(--light-gold);
+    }
+
+    .logo-area p {
+      font-size: 11px;
+      color: #e8edf2;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--light-gold);
+    }
+
+    .menu-toggle {
+      display: none;
+      border: none;
+      background: none;
+      color: white;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    .hero {
+      background:
+        linear-gradient(rgba(9,31,52,.82), rgba(9,31,52,.82)),
+        url('https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=1800&q=85');
+      background-size: cover;
+      background-position: center;
+      min-height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+      color: white;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 5vw, 48px);
+      color: var(--light-gold);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 16px;
+    }
+
+    .breadcrumb {
+      padding: 18px 6%;
+      font-size: 14px;
+      background: white;
+    }
+
+    .breadcrumb a {
+      color: #a47b32;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .products-section {
+      padding: 55px 6% 70px;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+      font-family: 'Playfair Display', serif;
+      color: var(--navy);
+      font-size: 34px;
+      margin-bottom: 10px;
+    }
+
+    .section-heading p {
+      color: #687887;
+      font-size: 15px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 18px rgba(16,43,70,.08);
+      transition: transform .3s, box-shadow .3s;
+      border: 1px solid #edf0f3;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(16,43,70,.14);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      background: #f0f0f0;
+    }
+
+    .product-info {
+      padding: 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-info h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .product-info p {
+      color: #6c7884;
+      font-size: 13px;
+      min-height: 42px;
+      margin-bottom: 16px;
+    }
+
+    .enquiry-btn {
+      display: inline-block;
+      margin-top: auto;
+      background: var(--navy);
+      color: white;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: .3s;
+    }
+
+    .enquiry-btn:hover {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .back-section {
+      text-align: center;
+      padding: 0 20px 60px;
+    }
+
+    .back-btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 700;
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 28px 15px;
+    }
+
+    footer p {
+      font-size: 13px;
+      margin: 5px 0;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      background: #25D366;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 27px;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,.25);
+      z-index: 1000;
+    }
+
+    @media (max-width: 1100px) {
+      .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 850px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      nav {
+        display: none;
+        position: absolute;
+        top: 83px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        padding: 20px;
+        gap: 18px;
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+    }
+
+    @media (max-width: 520px) {
+      header {
+        padding: 12px 4%;
+      }
+
+      .logo-area h2 {
+        font-size: 16px;
+      }
+
+      .logo-area p {
+        font-size: 9px;
+      }
+
+      .logo-area img {
+        width: 45px;
+        height: 45px;
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .product-card img {
+        height: 220px;
+      }
+
+      .section-heading h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-area">
+    <img src="images/logo.jpeg" alt="Sonia General Trading Logo">
+    <div>
+      <h2>SONIA GENERAL TRADING LLC</h2>
+      <p>QUALITY PRODUCTS • TRUSTED SERVICE</p>
+    </div>
+  </div>
+
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+
+  <nav id="navbar">
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#products">Categories</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Pulses & Food Products</h1>
+    <p>Explore our range of dals, canned seafood, tamarind, soya products and other packaged food essentials.</p>
+  </div>
+</section>
+
+<div class="breadcrumb">
+  <a href="index.html">Home</a> / Pulses
+</div>
+
+<section class="products-section">
+  <div class="section-heading">
+    <h2>Our Pulses Collection</h2>
+    <p>Explore our available brands and food products.</p>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<div class="back-section">
+  <a href="index.html#products" class="back-btn">← Back to All Categories</a>
+</div>
+
+<footer>
+  <p><strong>SONIA GENERAL TRADING LLC</strong></p>
+  <p>Quality Products • Trusted Service</p>
+  <p>© 2026 Sonia General Trading LLC. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp-float" id="whatsappFloat" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+<script>
+  // Replace with your WhatsApp number including country code.
+  // Example: 971501234567
+  const whatsappNumber = "971XXXXXXXXX";
+
+  const products = [
+    {
+      name: "SOHNA",
+      description: "Sohna food products.",
+      image: "photo-1515543904379-3d757afe72e4"
+    },
+    {
+      name: "GOLDEN ROYAL MASHROOM",
+      description: "Mushroom products.",
+      image: "photo-1504545102780-26774c1bb073"
+    },
+    {
+      name: "HILWA CHICKEN STOCK",
+      description: "Chicken stock.",
+      image: "photo-1547592180-85f173990554"
+    },
+    {
+      name: "VIRGINA GREEN GARDEN HOMOS TAHINA",
+      description: "Homos tahina.",
+      image: "photo-1472476443507-c7a5948772fc"
+    },
+    {
+      name: "ZWAN",
+      description: "Zwan food products.",
+      image: "photo-1547592180-85f173990554"
+    },
+    {
+      name: "FRESH CO CORN FLOUR",
+      description: "Corn flour.",
+      image: "photo-1574323347407-f5e1ad6d020b"
+    },
+    {
+      name: "777 TAMRIND",
+      description: "Tamarind.",
+      image: "photo-1603905179139-d6c4e9f8e6a2"
+    },
+    {
+      name: "555 SARDINES",
+      description: "Canned sardines.",
+      image: "photo-1535399831218-d5bd36d1a6b3"
+    },
+    {
+      name: "QUASURI METHI",
+      description: "Qasuri methi.",
+      image: "photo-1596040033229-a9821ebd058d"
+    },
+    {
+      name: "MARA ITALIAN GOODNESS PRODUCTS",
+      description: "Italian food products.",
+      image: "photo-1498837167922-ddd27525d352"
+    },
+    {
+      name: "AMERICAN LIGHT MEAT TUNA",
+      description: "Light meat tuna.",
+      image: "photo-1535399831218-d5bd36d1a6b3"
+    },
+    {
+      name: "WORLD RECIEPES CANNED SARDINE",
+      description: "Canned sardines.",
+      image: "photo-1535399831218-d5bd36d1a6b3"
+    },
+    {
+      name: "LEEMA CANNED SARDINES",
+      description: "Canned sardines.",
+      image: "photo-1535399831218-d5bd36d1a6b3"
+    },
+    {
+      name: "SPIKE LIGHT MEAT TUNA",
+      description: "Light meat tuna.",
+      image: "photo-1535399831218-d5bd36d1a6b3"
+    },
+    {
+      name: "GOLDEN ROYAL",
+      description: "Tuna flakes.",
+      image: "photo-1535399831218-d5bd36d1a6b3"
+    },
+    {
+      name: "ALALAI",
+      description: "Skip jack tuna.",
+      image: "photo-1535399831218-d5bd36d1a6b3"
+    },
+    {
+      name: "MITCHELL’SSARSON KA SAAG",
+      description: "Sarson ka saag.",
+      image: "photo-1547592180-85f173990554"
+    },
+    {
+      name: "CALIFORNIA GARDEN",
+      description: "Solid skip jack tuna.",
+      image: "photo-1535399831218-d5bd36d1a6b3"
+    },
+    {
+      name: "PANKAJ PAPPAD",
+      description: "Pappad products.",
+      image: "photo-1547592180-85f173990554"
+    },
+    {
+      name: "NELLARA TAMRIND AND BLACK TAMRIND",
+      description: "Tamarind and black tamarind.",
+      image: "photo-1603905179139-d6c4e9f8e6a2"
+    },
+    {
+      name: "777 DALS",
+      description: "Dals and pulses.",
+      image: "photo-1515543904379-3d757afe72e4"
+    },
+    {
+      name: "88 MOONG WHOLES",
+      description: "Whole moong beans.",
+      image: "photo-1515543904379-3d757afe72e4"
+    },
+    {
+      name: "VOLGA SOYA WADI",
+      description: "Soya wadi.",
+      image: "photo-1515543904379-3d757afe72e4"
+    },
+    {
+      name: "VOLGA SEMOLINA",
+      description: "Semolina.",
+      image: "photo-1574323347407-f5e1ad6d020b"
+    }
+  ];
+
+  const productGrid = document.getElementById("productGrid");
+
+  products.forEach((product) => {
+    const message = `Hello, I am interested in ${product.name}. Please share more details.`;
+
+    const card = document.createElement("div");
+    card.className = "product-card";
+
+    const image = document.createElement("img");
+    image.src = `https://images.unsplash.com/${product.image}?auto=format&fit=crop&w=700&q=80`;
+    image.alt = product.name;
+    image.loading = "lazy";
+
+    const info = document.createElement("div");
+    info.className = "product-info";
+
+    const title = document.createElement("h3");
+    title.textContent = product.name;
+
+    const description = document.createElement("p");
+    description.textContent = product.description;
+
+    const enquiry = document.createElement("a");
+    enquiry.className = "enquiry-btn";
+    enquiry.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+    enquiry.target = "_blank";
+    enquiry.rel = "noopener";
+    enquiry.textContent = "Enquire on WhatsApp";
+
+    info.appendChild(title);
+    info.appendChild(description);
+    info.appendChild(enquiry);
+
+    card.appendChild(image);
+    card.appendChild(info);
+
+    productGrid.appendChild(card);
+  });
+
+  document.getElementById("whatsappFloat").href =
+    `https://wa.me/${whatsappNumber}`;
+
+  function toggleMenu() {
+    document.getElementById("navbar").classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>

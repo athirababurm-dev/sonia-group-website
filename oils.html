@@ -1,0 +1,1071 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cooking & Edible Oils | SONIA GENERAL TRADING LLC</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #102b46;
+    --gold: #d6ad5b;
+    --light-gold: #e5bd69;
+    --cream: #f8f6f1;
+    --text: #333;
+    --muted: #777;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.header {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,.12);
+}
+
+.nav-container {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+}
+
+.logo img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.logo-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    line-height: 1.1;
+}
+
+.logo-text span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.logo-text small {
+    color: var(--light-gold);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.nav-container nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-container nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.nav-container nav a:hover {
+    color: var(--light-gold);
+}
+
+.nav-button {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 11px 18px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.category-hero {
+    min-height: 340px;
+    background:
+        linear-gradient(rgba(9,31,51,.78), rgba(9,31,51,.78)),
+        url('https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=1600&q=85')
+        center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    padding: 65px 0;
+}
+
+.eyebrow {
+    color: var(--light-gold);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.category-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.category-hero h1 span {
+    color: var(--light-gold);
+}
+
+.category-hero p {
+    max-width: 720px;
+    margin: auto;
+    color: #eee;
+    font-size: 15px;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+    padding: 17px 0;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.breadcrumb a {
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    padding: 40px 0 30px;
+}
+
+.section-label {
+    color: #ad8538;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.intro h2 span {
+    color: #bd9145;
+}
+
+.intro p {
+    max-width: 720px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* SUBCATEGORY NAVIGATION */
+
+.subcategory-navigation {
+    background: var(--cream);
+    padding: 23px 0;
+    margin: 15px 0 30px;
+}
+
+.subcategory-navigation h3 {
+    text-align: center;
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+}
+
+.category-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.category-links a {
+    background: white;
+    color: var(--navy);
+    text-decoration: none;
+    border: 1px solid #e5dfd2;
+    border-radius: 30px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.category-links a:hover {
+    background: var(--navy);
+    color: white;
+}
+
+/* SUBCATEGORY SECTIONS */
+
+.subcategory-section {
+    padding: 32px 0;
+    border-bottom: 1px solid #eee;
+    scroll-margin-top: 110px;
+}
+
+.subcategory-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.heading-number {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    display: grid;
+    place-items: center;
+    background: var(--navy);
+    color: var(--light-gold);
+    font-weight: 700;
+    border-radius: 50%;
+}
+
+.subcategory-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 25px;
+}
+
+.subcategory-heading p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* PRODUCT GRID */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #eee;
+    border-radius: 9px;
+    overflow: hidden;
+    background: white;
+    transition: .3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,.04);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.10);
+}
+
+.product-image {
+    height: 165px;
+    overflow: hidden;
+    background: var(--cream);
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 16px;
+    text-align: center;
+}
+
+.product-info .product-type {
+    color: #ad8538;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.product-info h3 {
+    color: var(--navy);
+    font-size: 15px;
+    margin: 8px 0;
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-info p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 14px;
+    min-height: 38px;
+}
+
+.product-enquiry {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-size: 11px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.product-enquiry:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+/* BACK BUTTON */
+
+.back-section {
+    text-align: center;
+    padding: 45px 0 60px;
+}
+
+.back-button {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.back-button:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0b2035;
+    color: white;
+    padding-top: 45px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.5fr;
+    gap: 35px;
+    padding-bottom: 35px;
+}
+
+.footer-logo {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.footer h3 {
+    color: var(--light-gold);
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.footer p,
+.footer a {
+    color: #d5dce4;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.footer-links a {
+    display: block;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: var(--light-gold);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,.12);
+    text-align: center;
+    padding: 17px;
+    font-size: 12px;
+    color: #c7cbd0;
+}
+
+/* WHATSAPP */
+
+.whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 999;
+    background: #25d366;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .nav-container nav {
+        gap: 13px;
+    }
+}
+
+@media(max-width: 800px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .nav-container nav {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .nav-container nav.active {
+        display: flex;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 13px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 520px) {
+    .container {
+        width: 92%;
+    }
+
+    .logo img {
+        width: 47px;
+        height: 47px;
+    }
+
+    .logo-text h2 {
+        font-size: 21px;
+    }
+
+    .logo-text span {
+        font-size: 9px;
+    }
+
+    .logo-text small {
+        font-size: 8px;
+    }
+
+    .category-hero {
+        min-height: 280px;
+    }
+
+    .category-hero p {
+        font-size: 13px;
+    }
+
+    .intro h2 {
+        font-size: 26px;
+    }
+
+    .subcategory-heading h2 {
+        font-size: 20px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .product-image {
+        height: 115px;
+    }
+
+    .product-info {
+        padding: 11px 7px;
+    }
+
+    .product-info h3 {
+        font-size: 12px;
+    }
+
+    .product-info p {
+        font-size: 10px;
+    }
+
+    .product-enquiry {
+        font-size: 10px;
+        padding: 8px 9px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpeg" alt="Sonia General Trading Logo">
+
+            <div class="logo-text">
+                <h2>SONIA</h2>
+                <span>GENERAL TRADING LLC</span>
+                <small>WHOLESALE &amp; RETAIL TRADING</small>
+            </div>
+        </a>
+
+        <nav id="navMenu">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#products">Products</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <a href="index.html#contact" class="nav-button">Get In Touch</a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+
+<section class="category-hero">
+
+    <div class="container hero-content">
+
+        <p class="eyebrow">SONIA GENERAL TRADING LLC</p>
+
+        <h1>
+            Cooking &amp; Edible<br>
+            <span>Oils</span>
+        </h1>
+
+        <p>
+            Explore our collection of cooking oils,
+            vegetable oils, sunflower oils, olive oils,
+            mustard oils and coconut oil.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- BREADCRUMB -->
+
+<div class="container breadcrumb">
+    <a href="index.html">Home</a> /
+    <a href="index.html#products">Product Categories</a> /
+    Oils
+</div>
+
+
+<!-- INTRO -->
+
+<section class="intro">
+    <div class="container">
+
+        <p class="section-label">OUR PRODUCT COLLECTION</p>
+
+        <h2>Explore Our <span>Oil Products</span></h2>
+
+        <p>
+            Browse our range of cooking and edible oils
+            from different brands. Contact us for product
+            availability, pricing and wholesale or retail enquiries.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- SUBCATEGORY NAVIGATION -->
+
+<section class="subcategory-navigation">
+    <div class="container">
+
+        <h3>Browse Oil Categories</h3>
+
+        <div class="category-links" id="categoryLinks"></div>
+
+    </div>
+</section>
+
+
+<!-- PRODUCTS -->
+
+<main class="container" id="productSections"></main>
+
+
+<!-- BACK BUTTON -->
+
+<section class="back-section">
+    <div class="container">
+        <a href="index.html#products" class="back-button">
+            ← Back to All Categories
+        </a>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div>
+            <img src="images/logo.jpeg"
+                 alt="SONIA GENERAL TRADING LLC"
+                 class="footer-logo">
+
+            <p>
+                SONIA GENERAL TRADING LLC offers wholesale
+                and retail trading of a wide range of products
+                with reliable delivery support.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#products">Product Categories</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+
+        <div>
+            <h3>Our Products</h3>
+            <p>Cooking &amp; Vegetable Oils</p>
+            <p>Sunflower &amp; Olive Oils</p>
+            <p>Mustard &amp; Coconut Oils</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 SONIA GENERAL TRADING LLC. All Rights Reserved.
+    </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+
+<a href="https://wa.me/971XXXXXXXXX"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer">
+    WhatsApp Enquiry
+</a>
+
+
+<script>
+
+/* =========================================
+   OIL PRODUCTS AND SUBCATEGORIES
+========================================= */
+
+/* Representative oil images are used here.
+   Replace them with actual product packaging photos
+   when those photos are available.
+*/
+
+const oilCategories = [
+
+    {
+        name: "Cooking & Palm Olein Oil",
+        image: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85",
+        products: [
+            {
+                name: "HAYAT",
+                type: "PALM OLEIN AND COOKING OIL"
+            },
+            {
+                name: "SULTANAK",
+                type: "COOKING OIL"
+            },
+            {
+                name: "SUPER SUN",
+                type: "COOKING OIL"
+            },
+            {
+                name: "AL WAHA",
+                type: "COOKING OIL"
+            },
+            {
+                name: "AL SHAFAA",
+                type: "COOKING OIL"
+            },
+            {
+                name: "AMIR",
+                type: "COOKING OIL"
+            },
+            {
+                name: "SINDBAD",
+                type: "COOKING OIL"
+            },
+            {
+                name: "SUNNY EVERYDAY",
+                type: "COOKING OIL"
+            },
+            {
+                name: "SHIFA GOLD",
+                type: "COOKING OIL"
+            }
+        ]
+    },
+
+    {
+        name: "Vegetable Oils",
+        image: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85",
+        products: [
+            {
+                name: "MABROOK",
+                type: "VEGETABLE OIL"
+            },
+            {
+                name: "ZAIN",
+                type: "VEGETABLE OIL"
+            },
+            {
+                name: "SHUROOQ",
+                type: "VEGETABLE OIL"
+            },
+            {
+                name: "SUNLITE",
+                type: "VEGETABLE OIL"
+            },
+            {
+                name: "MUMTAZ",
+                type: "VEGETABLE OIL"
+            }
+        ]
+    },
+
+    {
+        name: "Sunflower Oils",
+        image: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85",
+        products: [
+            {
+                name: "SUNFLOW",
+                type: "SUNFLOWER OIL"
+            },
+            {
+                name: "NOOR",
+                type: "SUNFLOWER OIL"
+            }
+        ]
+    },
+
+    {
+        name: "Olive Oils",
+        image: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85",
+        products: [
+            {
+                name: "ZAHARA",
+                type: "SPANISH EXTRA VIRGIN OLIVE OIL"
+            },
+            {
+                name: "RAFAEL SALGADO",
+                type: "SPANISH OLIVE OIL"
+            }
+        ]
+    },
+
+    {
+        name: "Mustard Oils",
+        image: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85",
+        products: [
+            {
+                name: "PRAN",
+                type: "MUSTARD OIL"
+            },
+            {
+                name: "MUGHAL",
+                type: "MUSTARD OIL"
+            },
+            {
+                name: "VIRGIN",
+                type: "MUSTARD OIL"
+            },
+            {
+                name: "BHARAT",
+                type: "MUSTARD OIL"
+            },
+            {
+                name: "SAATVIK",
+                type: "MUSTARD OIL"
+            }
+        ]
+    },
+
+    {
+        name: "Coconut Oil",
+        image: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85",
+        products: [
+            {
+                name: "CBC WHITE COCONUT OIL",
+                type: "WHITE COCONUT OIL"
+            }
+        ]
+    }
+
+];
+
+
+/* =========================================
+   CREATE SUBCATEGORY NAVIGATION
+========================================= */
+
+const categoryLinks = document.getElementById("categoryLinks");
+
+const productSections = document.getElementById("productSections");
+
+oilCategories.forEach((category, index) => {
+
+    const sectionId = "oil-category-" + (index + 1);
+
+    const link = document.createElement("a");
+
+    link.href = "#" + sectionId;
+
+    link.textContent = category.name;
+
+    categoryLinks.appendChild(link);
+
+
+    /* CREATE SUBCATEGORY SECTION */
+
+    const section = document.createElement("section");
+
+    section.className = "subcategory-section";
+
+    section.id = sectionId;
+
+
+    const heading = document.createElement("div");
+
+    heading.className = "subcategory-heading";
+
+    heading.innerHTML = `
+        <div class="heading-number">
+            ${String(index + 1).padStart(2, "0")}
+        </div>
+
+        <div>
+            <h2>${category.name}</h2>
+            <p>${category.products.length} products</p>
+        </div>
+    `;
+
+
+    const grid = document.createElement("div");
+
+    grid.className = "product-grid";
+
+
+    /* CREATE PRODUCT CARDS */
+
+    category.products.forEach(product => {
+
+        const card = document.createElement("article");
+
+        card.className = "product-card";
+
+        const message = encodeURIComponent(
+            "Hello SONIA GENERAL TRADING LLC, I would like to enquire about " +
+            product.name + " (" + product.type + "). Please share availability and price."
+        );
+
+        card.innerHTML = `
+            <div class="product-image">
+                <img
+                    src="${category.image}"
+                    alt="${product.name} ${product.type}"
+                    loading="lazy">
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-type">${product.type}</span>
+
+                <h3>${product.name}</h3>
+
+                <p>
+                    ${product.type} available for
+                    wholesale and retail enquiry.
+                </p>
+
+                <a
+                    class="product-enquiry"
+                    href="https://wa.me/971XXXXXXXXX?text=${message}"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Enquire on WhatsApp →
+                </a>
+
+            </div>
+        `;
+
+        grid.appendChild(card);
+
+    });
+
+
+    section.appendChild(heading);
+
+    section.appendChild(grid);
+
+    productSections.appendChild(section);
+
+});
+
+
+/* =========================================
+   MOBILE NAVIGATION
+========================================= */
+
+const menuToggle = document.getElementById("menuToggle");
+
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", function() {
+
+    navMenu.classList.toggle("active");
+
+    const isOpen = navMenu.classList.contains("active");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.innerHTML = isOpen ? "✕" : "☰";
+
+});
+
+
+navMenu.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navMenu.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.innerHTML = "☰";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

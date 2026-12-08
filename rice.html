@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rice Products | Sonia General Trading LLC</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --navy: #102b46;
+      --gold: #d6ad5b;
+      --light-gold: #e5bd69;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: #26384a;
+      background: #f7f8fa;
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 14px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 12px rgba(0,0,0,.15);
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-area img {
+      width: 55px;
+      height: 55px;
+      object-fit: contain;
+      border-radius: 6px;
+      background: white;
+    }
+
+    .logo-area h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: var(--light-gold);
+    }
+
+    .logo-area p {
+      font-size: 11px;
+      color: #e8edf2;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--light-gold);
+    }
+
+    .menu-toggle {
+      display: none;
+      border: none;
+      background: none;
+      color: white;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    .hero {
+      background:
+        linear-gradient(rgba(9,31,52,.82), rgba(9,31,52,.82)),
+        url('https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1800&q=85');
+      background-size: cover;
+      background-position: center;
+      min-height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+      color: white;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 5vw, 48px);
+      color: var(--light-gold);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      font-size: 16px;
+    }
+
+    .breadcrumb {
+      padding: 18px 6%;
+      font-size: 14px;
+      background: white;
+    }
+
+    .breadcrumb a {
+      color: #a47b32;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .products-section {
+      padding: 55px 6% 70px;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+      font-family: 'Playfair Display', serif;
+      color: var(--navy);
+      font-size: 34px;
+      margin-bottom: 10px;
+    }
+
+    .section-heading p {
+      color: #687887;
+      font-size: 15px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 18px rgba(16,43,70,.08);
+      transition: transform .3s, box-shadow .3s;
+      border: 1px solid #edf0f3;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(16,43,70,.14);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      background: #f0f0f0;
+    }
+
+    .product-info {
+      padding: 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-info h3 {
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .product-info p {
+      color: #6c7884;
+      font-size: 14px;
+      min-height: 42px;
+      margin-bottom: 16px;
+    }
+
+    .enquiry-btn {
+      display: inline-block;
+      margin-top: auto;
+      background: var(--navy);
+      color: white;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: .3s;
+    }
+
+    .enquiry-btn:hover {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .back-section {
+      text-align: center;
+      padding: 0 20px 60px;
+    }
+
+    .back-btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 700;
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 28px 15px;
+    }
+
+    footer p {
+      font-size: 13px;
+      margin: 5px 0;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      background: #25D366;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 27px;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,.25);
+      z-index: 1000;
+    }
+
+    @media (max-width: 1100px) {
+      .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 850px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      nav {
+        display: none;
+        position: absolute;
+        top: 83px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        padding: 20px;
+        gap: 18px;
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+    }
+
+    @media (max-width: 520px) {
+      header {
+        padding: 12px 4%;
+      }
+
+      .logo-area h2 {
+        font-size: 16px;
+      }
+
+      .logo-area p {
+        font-size: 9px;
+      }
+
+      .logo-area img {
+        width: 45px;
+        height: 45px;
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .product-card img {
+        height: 230px;
+      }
+
+      .section-heading h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-area">
+    <img src="images/logo.jpeg" alt="Sonia General Trading Logo">
+    <div>
+      <h2>SONIA GENERAL TRADING LLC</h2>
+      <p>QUALITY PRODUCTS • TRUSTED SERVICE</p>
+    </div>
+  </div>
+
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+
+  <nav id="navbar">
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#products">Categories</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Rice Collection</h1>
+    <p>Explore our range of rice brands and quality rice products for everyday meals and special occasions.</p>
+  </div>
+</section>
+
+<div class="breadcrumb">
+  <a href="index.html">Home</a> / Rice
+</div>
+
+<section class="products-section">
+  <div class="section-heading">
+    <h2>Our Rice Collection</h2>
+    <p>Explore our available rice brands.</p>
+  </div>
+
+  <div class="product-grid">
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80" alt="Lucky Gold rice">
+      <div class="product-info">
+        <h3>LUCKY GOLD</h3>
+        <p>Rice products.</p>
+        <a class="enquiry-btn" href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20LUCKY%20GOLD%20RICE" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=80" alt="Volga rice">
+      <div class="product-info">
+        <h3>VOLGA</h3>
+        <p>Rice products.</p>
+        <a class="enquiry-btn" href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20VOLGA%20RICE" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=700&q=80" alt="Gautham rice">
+      <div class="product-info">
+        <h3>GAUTHAM</h3>
+        <p>Rice products.</p>
+        <a class="enquiry-btn" href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20GAUTHAM%20RICE" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80" alt="Mahmood rice">
+      <div class="product-info">
+        <h3>MAHMOOD</h3>
+        <p>Rice products.</p>
+        <a class="enquiry-btn" href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20MAHMOOD%20RICE" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=80" alt="PRL rice">
+      <div class="product-info">
+        <h3>PRL</h3>
+        <p>Rice products.</p>
+        <a class="enquiry-btn" href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20PRL%20RICE" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=700&q=80" alt="M.J Rice Manjeswari">
+      <div class="product-info">
+        <h3>M.J RICE MANJESWARI</h3>
+        <p>Manjeswari rice.</p>
+        <a class="enquiry-btn" href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20M.J%20RICE%20MANJESWARI" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80" alt="Mumtas rice">
+      <div class="product-info">
+        <h3>MUMTAS RICE</h3>
+        <p>Rice products.</p>
+        <a class="enquiry-btn" href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20MUMTAS%20RICE" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=80" alt="Jhakas rice">
+      <div class="product-info">
+        <h3>JHAKAS</h3>
+        <p>Rice products.</p>
+        <a class="enquiry-btn" href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20JHAKAS%20RICE" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="back-section">
+  <a href="index.html#products" class="back-btn">← Back to All Categories</a>
+</div>
+
+<footer>
+  <p><strong>SONIA GENERAL TRADING LLC</strong></p>
+  <p>Quality Products • Trusted Service</p>
+  <p>© 2026 Sonia General Trading LLC. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/971XXXXXXXXX"
+   target="_blank"
+   rel="noopener"
+   aria-label="WhatsApp">✆</a>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navbar").classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>

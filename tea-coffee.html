@@ -1,0 +1,851 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tea & Coffee | SONIA GENERAL TRADING LLC</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #25364a;
+    background: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.header {
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #102b46;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo-text h2 {
+    font-size: 25px;
+    color: #102b46;
+}
+
+.logo-text span {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo-text small {
+    display: block;
+    font-size: 9px;
+    color: #a47b31;
+    margin-top: 4px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+nav a {
+    color: #25364a;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #bd8b32;
+}
+
+.nav-button {
+    background: #102b46;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #102b46;
+}
+
+/* CATEGORY BANNER */
+
+.category-banner {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(rgba(10,31,51,0.82),
+                        rgba(10,31,51,0.82)),
+        url("https://images.unsplash.com/photo-1544787219-7f47a08a9b5?w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+}
+
+.category-banner-content {
+    padding: 70px 0;
+}
+
+.eyebrow {
+    color: #e5bd69;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.category-banner h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.category-banner h1 span {
+    color: #e5bd69;
+}
+
+.description {
+    max-width: 550px;
+    color: #eeeeee;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-gold {
+    background: #d6ad5b;
+    color: #102b46;
+}
+
+.btn-gold:hover {
+    background: #ffffff;
+}
+
+/* PRODUCT SECTION */
+
+.category-products {
+    background: #f7f8fa;
+    padding: 85px 0 90px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-label {
+    color: #a47b31;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #102b46;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 span {
+    color: #bd8b32;
+}
+
+.section-heading p:last-child {
+    color: #687583;
+    line-height: 1.7;
+}
+
+/* PRODUCT GRID */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/* PRODUCT CARD */
+
+.product-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e9edf1;
+    box-shadow: 0 5px 20px rgba(16,43,70,0.06);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(16,43,70,0.13);
+}
+
+.product-image {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-info {
+    padding: 22px;
+}
+
+.product-type {
+    display: inline-block;
+    color: #a47b31;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.product-info h3 {
+    color: #102b46;
+    font-size: 19px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.product-info p {
+    color: #687583;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 48px;
+    margin-bottom: 18px;
+}
+
+.product-enquiry {
+    display: inline-block;
+    color: #102b46;
+    font-weight: 700;
+    font-size: 14px;
+    border-bottom: 2px solid #d6ad5b;
+    padding-bottom: 5px;
+}
+
+.product-enquiry:hover {
+    color: #bd8b32;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #102b46;
+    color: #ffffff;
+    padding-top: 55px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-logo {
+    width: 90px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    background: #ffffff;
+    border-radius: 5px;
+}
+
+.footer p {
+    color: #cbd3dc;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.footer h3 {
+    margin-bottom: 18px;
+    color: #e5bd69;
+}
+
+.footer-links a {
+    display: block;
+    color: #cbd3dc;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #e5bd69;
+}
+
+.copyright {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    font-size: 13px;
+    color: #cbd3dc;
+}
+
+/* WHATSAPP */
+
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: #25D366;
+    color: #ffffff;
+    padding: 14px 22px;
+    border-radius: 50px;
+    font-weight: 700;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 999;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+    .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    nav {
+        gap: 14px;
+    }
+}
+
+@media (max-width: 850px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .logo img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .logo-text h2 {
+        font-size: 20px;
+    }
+
+    .logo-text span {
+        font-size: 10px;
+    }
+
+    .logo-text small {
+        font-size: 8px;
+    }
+
+    .category-banner {
+        min-height: 320px;
+    }
+
+    .category-banner-content {
+        padding: 50px 0;
+    }
+
+    .category-products {
+        padding: 55px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .product-image {
+        height: 250px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .whatsapp-float {
+        right: 15px;
+        bottom: 15px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpeg" alt="Sonia Logo">
+
+            <div class="logo-text">
+                <h2>SONIA</h2>
+                <span>GENERAL TRADING LLC</span>
+                <small>WHOLESALE &amp; RETAIL TRADING</small>
+            </div>
+        </a>
+
+        <nav id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#products">Categories</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <a href="index.html#contact" class="nav-button">
+            Get In Touch
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </div>
+</header>
+
+
+<!-- BANNER -->
+
+<section class="category-banner">
+    <div class="container category-banner-content">
+
+        <p class="eyebrow">OUR PRODUCT COLLECTION</p>
+
+        <h1>Tea &amp; <span>Coffee</span></h1>
+
+        <p class="description">
+            Explore our tea, tea powder and coffee collection
+            for wholesale and retail requirements.
+        </p>
+
+        <a href="index.html#products" class="btn btn-gold">
+            ← Back to Categories
+        </a>
+
+    </div>
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section class="category-products">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-label">OUR TEA &amp; COFFEE RANGE</p>
+
+            <h2>Available <span>Products</span></h2>
+
+            <p>
+                Browse our selection of premium tea,
+                tea powders and coffee products.
+            </p>
+        </div>
+
+        <div class="product-grid">
+
+
+            <!-- 1 LIWA -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=700&q=85"
+                         alt="Liwa Premium Tea" loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-type">PREMIUM TEA</span>
+                    <h3>LIWA</h3>
+                    <p>Premium tea products.</p>
+
+                    <a href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20Liwa%20Premium%20Tea"
+                       class="product-enquiry">
+                        Enquire Now →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 2 MAHRA -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?w=700&q=85"
+                         alt="Mahra Tea Powder" loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-type">TEA POWDER</span>
+                    <h3>MAHRA</h3>
+                    <p>Tea powder products.</p>
+
+                    <a href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20Mahra%20Tea%20Powder"
+                       class="product-enquiry">
+                        Enquire Now →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 3 NESCAFE -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=700&q=85"
+                         alt="Nescafe Coffee" loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-type">COFFEE</span>
+                    <h3>NESCAFE</h3>
+                    <p>Coffee products.</p>
+
+                    <a href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20Nescafe%20Coffee"
+                       class="product-enquiry">
+                        Enquire Now →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 4 AVT -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1544787219-7f47a08a9b5?w=700&q=85"
+                         alt="AVT Premium Tea" loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-type">PREMIUM TEA</span>
+                    <h3>AVT</h3>
+                    <p>Premium tea products.</p>
+
+                    <a href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20AVT%20Premium%20Tea"
+                       class="product-enquiry">
+                        Enquire Now →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 5 ALOKOZAY -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1563911892437-1fresa?w=700&q=85"
+                         alt="Alokozay Tea Products" loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-type">TEA PRODUCTS</span>
+                    <h3>ALOKOZAY</h3>
+                    <p>A range of tea products.</p>
+
+                    <a href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20Alokozay%20Tea"
+                       class="product-enquiry">
+                        Enquire Now →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 6 LORD CAFEE -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=700&q=85"
+                         alt="Lord Cafee Turkish Coffee" loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-type">TURKISH COFFEE</span>
+                    <h3>LORD CAFEE</h3>
+                    <p>Turkish coffee products.</p>
+
+                    <a href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20Lord%20Cafee%20Turkish%20Coffee"
+                       class="product-enquiry">
+                        Enquire Now →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 7 JOHAR JOSHANDA -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=700&q=85"
+                         alt="Johar Joshanda" loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-type">JOSHANDA</span>
+                    <h3>JOHAR JOSHANDA</h3>
+                    <p>Johar Joshanda product.</p>
+
+                    <a href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20Johar%20Joshanda"
+                       class="product-enquiry">
+                        Enquire Now →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 8 LIPTON -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?w=700&q=85"
+                         alt="Lipton Tea Powder" loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-type">TEA POWDERS</span>
+                    <h3>LIPTON</h3>
+                    <p>Tea powder products.</p>
+
+                    <a href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20Lipton%20Tea"
+                       class="product-enquiry">
+                        Enquire Now →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 9 BROOKE BOND RED LABEL -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=700&q=85"
+                         alt="Brooke Bond Red Label Premium Tea" loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-type">PREMIUM TEA</span>
+                    <h3>BROOKE BOND RED LABEL</h3>
+                    <p>Premium tea products.</p>
+
+                    <a href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20Brooke%20Bond%20Red%20Label"
+                       class="product-enquiry">
+                        Enquire Now →
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 10 AL K BOUS -->
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=700&q=85"
+                         alt="Al K Bous Tea Powder" loading="lazy">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-type">TEA POWDER</span>
+                    <h3>AL K BOUS</h3>
+                    <p>Tea powder products.</p>
+
+                    <a href="https://wa.me/971XXXXXXXXX?text=I%20am%20interested%20in%20Al%20K%20Bous%20Tea%20Powder"
+                       class="product-enquiry">
+                        Enquire Now →
+                    </a>
+                </div>
+            </article>
+
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div class="footer-about">
+            <img src="images/logo.jpeg"
+                 alt="SONIA GENERAL TRADING LLC"
+                 class="footer-logo">
+
+            <p>
+                Wholesale and retail trading of quality products
+                with reliable delivery support.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#products">Categories</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+
+        <div class="footer-products">
+            <h3>Our Categories</h3>
+            <p>Soft Drinks &amp; Drinking Waters</p>
+            <p>Tea &amp; Coffee</p>
+            <p>Spices &amp; Food Items</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 SONIA GENERAL TRADING LLC.
+        All Rights Reserved.
+    </div>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/971XXXXXXXXX"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer">
+    WhatsApp
+</a>
+
+
+<!-- MOBILE MENU -->
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+if (menuToggle && navMenu) {
+    menuToggle.addEventListener("click", function () {
+        const isOpen = navMenu.classList.toggle("active");
+        menuToggle.setAttribute("aria-expanded", isOpen);
+    });
+}
+</script>
+
+</body>
+</html>
